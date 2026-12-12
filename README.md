@@ -234,19 +234,48 @@ System Design & Cloud
 <!-- ░░░░░░░░░░░░░░░░░░░░ FEATURED PROJECTS ░░░░░░░░░░░░░░░░░░░░ -->
 <h2 align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1000&repeat=false&color=7DD3FC&center=true&vCenter=true&width=800&height=45&lines=Featured+Projects" alt="Featured Projects"/></h2>
 
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<h3 align="center"><a href="https://github.com/aadityagupta01/peopledesk-ai">🤖 PeopleDesk AI</a></h3>
+
 <p align="center">
-  <a href="https://github.com/aadityagupta01/AI-Voice-Detection">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aadityagupta01&repo=AI-Voice-Detection&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=7b2ff7&text_color=c9d1d9" alt="AI-Voice-Detection"/>
-  </a>
-  <a href="https://github.com/aadityagupta01/Grocery-Delivery-FullStack-Project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aadityagupta01&repo=Grocery-Delivery-FullStack-Project&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=7b2ff7&text_color=c9d1d9" alt="Grocery-Delivery-FullStack-Project"/>
-  </a>
+<img src="https://img.shields.io/badge/Status-Currently%20Building-F9C80E?style=for-the-badge&labelColor=0d1117" alt="Status: Currently Building"/>
 </p>
+
+<p align="center">A multi-agent HR assistant that answers questions from policy PDFs using RAG with citations, and runs a LangGraph leave workflow with manager approval.</p>
+
+<p align="center">🚧 <b>Actively building and upgrading it with new features.</b></p>
+
 <p align="center">
-  <a href="https://github.com/aadityagupta01/n8n-ai-automation-labs">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aadityagupta01&repo=n8n-ai-automation-labs&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=7b2ff7&text_color=c9d1d9" alt="n8n-ai-automation-labs"/>
-  </a>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<img src="https://img.shields.io/badge/Pinecone-00F5D4?style=for-the-badge" alt="Pinecone"/>
 </p>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<h3 align="center"><a href="https://github.com/aadityagupta01/Deep-Packet-Inspection-System">🔍 Deep Packet Inspection System</a></h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Domain-Computer%20Networks-3A86FF?style=for-the-badge&labelColor=0d1117" alt="Domain: Computer Networks"/>
+</p>
+
+<p align="center">A C++ project focused on deep packet inspection: examining network traffic beyond packet headers, down to the data each packet carries.</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/Networking-7B2FF7?style=for-the-badge" alt="Networking"/>
+<img src="https://img.shields.io/badge/Packet%20Analysis-FF4D6D?style=for-the-badge" alt="Packet Analysis"/>
+</p>
+
+</td>
+</tr>
+</table>
 
 <!-- ░░░░░░░░░░░░░░░░░░░░ CODING PROFILES ░░░░░░░░░░░░░░░░░░░░ -->
 <h2 align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=1000&repeat=false&color=7DD3FC&center=true&vCenter=true&width=800&height=45&lines=Competitive+Programming" alt="Competitive Programming"/></h2>
